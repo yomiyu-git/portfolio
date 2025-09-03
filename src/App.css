@@ -1,0 +1,659 @@
+@font-face {
+  font-family: 'Inknut Antiqua';
+  src: url('/fonts/InknutAntiqua-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@keyframes fadeRise {
+0% {
+opacity: 0;
+transform: translateY(50px);
+}
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+html, body {
+  font-size: 16px;
+  background-color: #f0f0f0;
+}
+
+.container-fluid {
+  display: flex;
+  background-color: #D9D9D9;
+  gap: 30px;
+  color: #515151;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 95vw;
+  height: 10vh;
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+.name {
+font-size: 2.5rem;
+font-family: 'Inknut Antiqua', serif;
+font-weight: bold;
+margin-right: 10px;
+}
+
+.navbar-nav {
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 20px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-size: 1.5rem;
+text-decoration: none;
+color: #515151;
+transition: Color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+text-decoration: none;
+color: #ac6d6d;
+cursor: pointer;
+}
+
+.contactbutt {
+font-size: 1.5rem;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-decoration: none;
+background-color: #ac6d6d;
+color: #f0f0f0;
+transition: background-color 0.3s ease, color 0.3s ease;
+border: none;
+height: 45px;
+width: 160px;
+margin: 5px;
+display: inline-flex;            
+justify-content: center;        
+align-items: center; 
+}
+
+.contactbutt:hover{
+background-color: #f0f0f0;
+color: #515151;
+cursor: pointer;
+}
+
+.intro {
+display: flex;
+gap: 30px;
+color: #515151;
+margin-bottom: 1px;
+top: 15vh;
+width: 90%;
+position: relative;
+z-index: 2;
+justify-content: center;
+align-items: center;
+margin: 0 auto; 
+}
+
+.imageko img {
+height: 850px;
+animation: fadeRise 1.2s ease-out forwards;
+}
+
+.inside-intro {
+justify-content: left;
+width: 32%;
+text-align: justify;
+}
+
+.inside-intro h1 {
+font-size: 3.5rem;
+font-family: 'Inknut Antiqua', serif;
+font-weight: bold;
+color: #515151;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+}
+
+.inside-intro p {
+font-size: 1.2rem;
+color: #515151;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+animation: fadeRise 1.2s ease-out forwards;
+}
+
+.pinkthing {
+  width: 100%;
+  z-index: 1;
+  position: relative;
+  top: 0;
+  background-image: url("images/pinkscallop.PNG");
+  background-size: 100% auto;
+  background-position: center top;
+}
+
+.car {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 10%;
+}
+
+.pinkthing h1 {
+  font-size: 4.5rem;
+  font-family: 'Inknut Antiqua', serif;
+  font-weight: bold;
+  color: #f0f0f0;
+  text-align: left;
+  margin-top: 6%;
+  margin-left: 5%;
+  margin-bottom: 1%;
+}
+
+.card {
+background-color: #D9D9D9;
+height: 90%;
+width: 30%;
+max-height: 600px;
+max-width: 600px;
+border-radius: 0px;
+padding: 15px;
+z-index: 2;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+align-items: center;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-text {
+font-size: 1.1rem;
+color: #515151;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-align: left;
+}
+
+.card-title {
+font-size: 3rem;
+font-family: 'Inknut Antiqua', serif;
+font-weight: bold;
+color: #515151;
+position: relative;
+text-align: left;
+}
+
+.card-body button {
+font-size: 1.1rem;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-decoration: none;
+background-color: #ac6d6d;
+color: #f0f0f0;
+transition: background-color 0.3s ease, color 0.3s ease;
+border: none;
+height: 45px;
+width: 100%;
+}
+
+.card-body button:hover {
+background-color: #f0f0f0;
+color: #515151;
+cursor: pointer;
+}
+
+.fade-gallery {
+  position: relative;
+  height: 275px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.fade-gallery img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: auto;
+  opacity: 0;
+  animation: fade 9s infinite;
+  object-fit: cover;
+  aspect-ratio: 16/9;
+}
+
+.fade-gallery img:nth-child(1) {
+  animation-delay: 0s;
+}
+.fade-gallery img:nth-child(2) {
+  animation-delay: 6s;
+}
+.fade-gallery img:nth-child(3) {
+  animation-delay: 12s;
+}
+
+@keyframes fade {
+  0%   { opacity: 0; }
+  10%  { opacity: 1; }   
+  30%  { opacity: 1; }   
+  40%  { opacity: 0; }   
+  100% { opacity: 0; }
+}
+
+.resume {
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  background: #515151;
+  width: 93%;
+  margin: 0 auto;
+  top: -5%;
+  z-index: 1;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.resume-content {
+  display: flex;
+  flex-direction: row;
+  white-space: nowrap;
+  justify-content: left;
+  margin-left: 5%;
+}
+
+.resume-content img {
+  height: 450px;
+  width: auto;
+  position: relative;
+  top: -100px;
+  margin-bottom: -60px;
+}
+
+.education h1 {
+font-size: 4.5rem;
+font-family: 'Inknut Antiqua', serif;
+color: #e0aaaa;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+}
+
+.education h2 {
+font-size: 2.5rem;
+font-family: 'Inknut Antiqua', serif;
+color: #D9D9D9;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+text-decoration: underline;
+}
+
+.education h3 {
+font-size: 2rem;
+font-family: 'Inknut Antiqua', serif;
+color: #D9D9D9;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+}
+
+.education h4 {
+font-size: 1.5rem;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-weight: bold;
+color: #D9D9D9;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+font-weight: lighter;
+}
+
+.education {
+  text-align: left;
+}
+
+.resume-content2 {
+  display: flex;
+  flex-direction: row;
+  white-space: nowrap;
+  justify-content: center;
+  margin-bottom: 50px;
+  gap: 1vw;
+}
+
+.skills {
+  animation: fadeRise 1.2s ease-out forwards;
+}
+
+.xperience {
+background-color: #D9D9D9;
+height: 1200px;
+width: 100%;
+text-align: left;
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+justify-content: center;
+padding: 20px;
+}
+
+.experience {
+  margin-top: 3%;
+}
+
+.experience h1 {
+font-size: 4.5rem;
+font-family: 'Inknut Antiqua', serif;
+color: #ac6d6d;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+margin-left: 5%;
+margin-right: 5%;
+}
+
+.experience h2 {
+font-size: 2.5rem;
+font-family: 'Inknut Antiqua', serif;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+text-decoration: underline;
+margin-left: 5%;
+margin-right: 5%;
+}
+
+.experience h3 {
+font-size: 2rem;
+font-family: 'Inknut Antiqua', serif;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+text-decoration: none;
+margin-left: 5%;
+margin-right: 5%;
+}
+
+.experience p {
+font-size: 1.5rem;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-weight: lighter;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+margin-left: 5%;
+margin-right: 5%;
+}
+
+.xperience img {
+  height: 60%;
+}
+
+.contact-me {
+  width: 100%;
+  z-index: 2;
+  position: relative;
+  top: -15%;
+  background-image: url("images/whitescallop.PNG");
+  background-size: 100% auto;
+  background-position: center top;
+  display: flex;
+  flex-direction: row;
+  text-align: left;
+  justify-content: center;
+  gap: 15vh;
+}
+
+.contact-me div {
+  margin-top: 20vh;
+  margin-bottom: 5%;
+}
+
+.contact-me img {
+  height: 550px;
+  margin-top: 20vh;
+}
+
+.contact-me h1 {
+font-size: 3.7rem;
+font-family: 'Inknut Antiqua', serif;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+}
+
+.contact-me h2 {
+font-size: 2.5rem;
+font-family: 'Inknut Antiqua', serif;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+text-decoration: none;
+}
+
+.contact-me h3 {
+font-size: 2rem;
+font-family: 'Inknut Antiqua', serif;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+text-decoration: none;
+}
+
+.contact-me form, textarea, input[type="text"], input[type="email"] {
+font-size: 1.3rem;
+width: 600px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+color: #515151;
+z-index: 1;
+position: relative;
+animation: fadeRise 1.2s ease-out forwards;
+text-decoration: none;
+margin: 1rem 0;
+}
+
+input[type="submit"] {
+font-size: 20px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+text-decoration: none;
+background-color: #515151;
+color: #f0f0f0;
+transition: background-color 0.3s ease, color 0.3s ease;
+border: none;
+height: 45px;
+width: 130px;
+}
+
+input[type="submit"]:hover {
+background-color: #ac6d6d;
+}
+
+.custom-alert {
+  position: fixed;
+  transform: translateX(-50%);
+  background: #ac6d6d;
+  border: 2px solid #ac6d6d;
+  color: #D9D9D9;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 999;
+  text-align: center;
+  font-family: 'Verdana', sans-serif;
+  animation: fadeRise 1.2s ease-out forwards;
+  top: 20%;
+  left: 37%;  
+}
+
+.custom-alert h3 {
+  margin: 0 0 10px 0;
+  padding: 0;
+  left: 50%;
+  animation: none;
+}
+
+.custom-alert h3 {
+  color: #D9D9D9;
+  transform: translateX(-50%);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.custom-alert button {
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    background-color: #D9D9D9;
+    color: #515151;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: none;
+    height: 35px;
+    width: 100px;
+    margin-left: 5px;
+}
+
+.portfolio-body {
+  background-image: url('/images/pinkscallopbg.PNG');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top center;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  min-height: 100vh; 
+  z-index: 1;
+  overflow-x: hidden;
+  transition: background-image 0.6s ease-in-out;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+  grid-auto-rows: auto;
+  grid-auto-flow: dense;
+  gap: 20px;
+  padding: 20px;
+  top: 15%;
+  overflow: hidden;
+  animation: fadeRise 1.2s ease-out forwards;
+  position: relative;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.watch-btn {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #515151;
+  color: #f0f0f0;
+  text-decoration: none;
+  border-radius: 8px;
+  display: inline-block;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  transition: background 0.3s ease;
+}
+
+.watch-btn:hover {
+  background-color: #ac6d6d;
+}
+
+
+.modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 800px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  animation: fadeRise 0.4s ease-out forwards;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  padding-top: 60px;
+}
+
+.modal-content img {
+  max-width: 100%;
+  height: auto;
+  width: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  max-height: 60vh;
+  object-fit: contain;
+}
+
+.modal-content h2 {
+  margin-top: 0px;
+  font-family: 'Inknut Antiqua', serif;
+  color: #515151;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.modal-content p {
+  margin-top: 0px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #515151;
+  font-size: 18px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 0px;
+  right: 10px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #ac6d6d;
+  cursor: pointer;
+  z-index: 999;
+  background: white;
+  padding: 5px 12px;
+}
+
+.watch-btn {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #515151;
+  color: #f0f0f0;
+  text-decoration: none;
+  border-radius: 8px;
+  display: inline-block;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  transition: background 0.3s ease;
+}
+
+.watch-btn:hover {
+  background-color: #ac6d6d;
+}
